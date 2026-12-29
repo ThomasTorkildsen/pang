@@ -35,3 +35,7 @@ Krever macOS 15 eller nyere og Apple Command Line Tools med macOS 15 SDK eller n
 Kommandoen bygger for denne Macen, signerer lokalt, installerer i `~/Applications/Pang.app` og åpner appen. Avslutt en kjørende Pang før du installerer på nytt. macOS kan be om tilgang igjen etter en ny bygging. Bruk `./Scripts/build.sh` for bare å bygge i `.build/`.
 
 Pang bruker SwiftUI og AppKit, en systemomfattende hurtigtast og ScreenCaptureKit. Skjermopptaket bruker H.264, opptil 24 bilder i sekundet og inntil 1920 piksler på lengste side.
+
+## Lisens
+
+Pang er åpen kildekode under [MIT-lisensen](LICENSE).
